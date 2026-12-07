@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mercedes-Benz Maroc | La Maison de l'étoile — Voitures neuves</title>
+<title>Mercedes-Benz Maroc | Nouveau GLC électrique, CLA 250+, EQS, Classe G — Auto Nejma</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='none' stroke='white' stroke-width='6'/%3E%3Cpath d='M50 50 L50 10 M50 50 L16 70 M50 50 L84 70' stroke='white' stroke-width='6'/%3E%3C/svg%3E">
-<meta name="description" content="Mercedes-Benz Maroc : la gamme, les prix en dirhams, le configurateur en direct, le stock et les showrooms Auto Nejma — Casablanca, Rabat, Tanger, Marrakech, Agadir, Fès.">
+<meta name="description" content="Mercedes-Benz Maroc : nouveau GLC électrique 489 ch, CLA 250+ jusqu'à 792 km, nouvel EQS 926 km, Classe G, AMG GT — prix en dirhams à titre indicatif, configurateur en direct, comparateur et showrooms Auto Nejma.">
 <style>
 :root{--noir:#000;--fond:#0a0a0a;--blanc:#fff;--gris:#a8a8a8;--gris2:#6f6f6f;--ligne:#262626;--bleu:#00adef;--serif:"Times New Roman",serif}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -231,6 +231,38 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 .mbar a:first-child{border-left:0;background:var(--bleu);color:#000;font-weight:700}
 @media(max-width:860px){.mbar{display:flex}body{padding-bottom:52px}}
 
+
+/* ---------- V4 : specs cartes, comparateur, WhatsApp, menu mobile ---------- */
+.specs{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.specs span{border:1px solid #333;padding:6px 12px;font-size:12.5px;border-radius:99px;color:#ddd;background:#0d0d0d}
+.cmp-pick{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
+.cmp-pick button{background:#111;color:#eee;border:1px solid #3a3a3a;padding:11px 18px;font-size:14px;border-radius:99px;transition:.2s}
+.cmp-pick button.on{background:var(--bleu);border-color:var(--bleu);color:#000;font-weight:600}
+.cmp-wrap{overflow-x:auto;border:1px solid var(--ligne)}
+table.cmp{width:100%;border-collapse:collapse;min-width:560px;background:#0d0d0d}
+table.cmp th,table.cmp td{padding:16px 18px;text-align:left;font-size:15px;border-bottom:1px solid var(--ligne)}
+table.cmp th{font-family:var(--serif);font-weight:400;font-size:19px;color:#fff}
+table.cmp td:first-child{color:var(--gris);font-size:13.5px;letter-spacing:.08em;text-transform:uppercase}
+table.cmp tr:last-child td{border-bottom:0}
+table.cmp td:nth-child(2){color:var(--bleu);font-weight:600}
+.cfg-sum{margin-top:18px;border-top:1px solid #222;padding-top:14px;display:grid;gap:8px;font-size:14px}
+.cfg-sum div{display:flex;justify-content:space-between;gap:14px}
+.cfg-sum span{color:var(--gris)}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:155;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.5);transition:.25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:28px;height:28px}
+@media(max-width:860px){.wa-float{right:14px;bottom:66px;width:50px;height:50px}}
+#starfield{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+@media(max-width:1080px){
+ header.open nav.main{display:flex;position:absolute;top:72px;left:0;right:0;background:rgba(0,0,0,.97);flex-direction:column;gap:0;padding:10px 28px 20px;border-bottom:1px solid var(--ligne)}
+ header.open nav.main a{padding:13px 0;font-size:16px;border-bottom:1px solid #1c1c1c}
+}
+@media (prefers-reduced-motion: reduce){
+ .grain,.marquee .track{animation:none}
+ .rv{opacity:1;transform:none;transition:none}
+ html{scroll-behavior:auto}
+}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.on{opacity:1;transform:none}
@@ -325,6 +357,7 @@ footer{background:#000;border-top:1px solid var(--ligne)}
     <nav class="main">
       <a href="#maison">La Maison</a>
       <a href="#modeles">Nos modèles</a>
+      <a href="#comparer">Comparer</a>
       <a href="#configurateur">Configurateur</a>
       <a href="#offres">Offres</a>
       <a href="#electrique">Électrique</a>
@@ -334,8 +367,8 @@ footer{background:#000;border-top:1px solid var(--ligne)}
     <div class="hright">
       <a class="hideS" href="#distributeur">Trouver un distributeur</a>
       <a href="#modeles" aria-label="Rechercher"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg></a>
-      <a href="#" aria-label="Compte"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg></a>
-      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="tel:0801020020" aria-label="Appeler Mercedes-Benz Maroc"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -344,19 +377,20 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 <div class="film-wrap" id="filmHero">
   <div class="film-pin">
     <canvas id="cvHero"></canvas>
+    <canvas id="starfield" aria-hidden="true"></canvas>
     <div class="film-shade"></div>
     <div class="film-copy">
       <div class="phase on" data-ph="0">
         <div class="kicker">Mercedes-Benz Maroc · Nouveau · 100 % électrique</div>
         <h1>Le nouveau GLC électrique.</h1>
-        <p class="sub">L'icône des SUV Mercedes-Benz arrive au Maroc. Jusqu'à 713 km d'autonomie, 489 ch, et l'intelligence MB.OS à bord — à découvrir au flagship de la Corniche de Casablanca.</p>
+        <p class="sub">L'icône des SUV Mercedes-Benz arrive au Maroc. 489 ch, jusqu'à 713 km d'autonomie, 0–100 km/h en 4,3 s et recharge 10–80 % en 22 min — à découvrir au flagship de la Corniche de Casablanca.</p>
         <div class="ctas"><a class="btn solid" href="#modeles">Découvrir le GLC</a><a class="btn ghost" href="#distributeur">Réserver un essai</a></div>
       </div>
       <div class="phase" data-ph="1">
         <div class="kicker">Design</div>
         <h1>L'étoile, en pleine lumière.</h1>
         <p class="sub">Calandre iconique éclairée, signature lumineuse DIGITAL LIGHT et silhouette de coupé : faites défiler, approchez-vous.</p>
-        <div class="chips"><span>489 ch</span><span>713 km WLTP</span><span>Architecture 800 V</span><span>Recharge 10–80 % en 29 min</span></div>
+        <div class="chips"><span>489 ch</span><span>713 km WLTP</span><span>Architecture 800 V</span><span>Recharge 10–80 % en 22 min</span></div>
       </div>
       <div class="phase" data-ph="2">
         <div class="kicker">À partir de 785 000 MAD</div>
@@ -392,7 +426,7 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 <!-- LA MAISON MERCEDES-BENZ MAROC -->
 <section class="bloc" id="maison" style="padding-bottom:30px">
   <div class="maison">
-    <div class="ph rv"><img src="assets/interior-card.jpg" alt="Flagship Mercedes-Benz Corniche de Casablanca — intérieur"></div>
+    <div class="ph rv"><img loading="lazy" decoding="async" src="assets/interior-card.jpg" alt="Flagship Mercedes-Benz Corniche de Casablanca — intérieur"></div>
     <div class="rv">
       <div class="kicker">La Maison de l'étoile · Maroc</div>
       <h2 class="titre">Le flagship de la Corniche de Casablanca.</h2>
@@ -411,7 +445,7 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 <section class="bloc" id="modeles">
   <div class="sec-head rv">
     <h2 class="titre">Nos modèles.</h2>
-    <p>Berlines, SUV, électriques et AMG : toute la gamme Mercedes-Benz, des compactes Classe A à l'icône Classe G.</p>
+    <p>Berlines, SUV, électriques et AMG : 8 modèles, du nouveau CLA 250+ à l'icône Classe G, avec leurs vraies fiches techniques.</p>
   </div>
   <div class="tabs rv" id="tabs">
     <button class="on" data-f="all">Tous les modèles</button>
@@ -419,52 +453,100 @@ footer{background:#000;border-top:1px solid var(--ligne)}
     <button data-f="berline">Berlines</button>
     <button data-f="elec">Électriques</button>
     <button data-f="icone">Icônes</button>
+    <button data-f="amg">AMG</button>
   </div>
   <p class="r1-hint rv">Survolez une carte : <b>même cadre, version nuit</b> — aucun zoom, juste l’autre version de la même image (effet R1 de notre Effects Lab).</p>
   <div class="grid">
     <article class="card rv" data-cat="suv elec">
-      <div class="ph"><img src="assets/hero-card.jpg" alt="Nouveau GLC électrique argent"><img class="r1-alt" src="assets/hero-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/hero-card.jpg" alt="Nouveau GLC électrique argent"><img class="r1-alt" src="assets/hero-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
       <div class="tx"><div class="cat">SUV · Électrique</div><h3>GLC électrique</h3>
-      <p>Le best-seller devient 100 % électrique : 489 ch, jusqu'à 713 km d'autonomie WLTP et la recharge ultra-rapide 800 V.</p>
+      <p>Le best-seller devient 100 % électrique : 489 ch, jusqu'à 713 km d'autonomie WLTP, recharge 10–80 % en 22 min sur borne 330 kW.</p>
+      <div class="specs"><span>489 ch</span><span>0–100 : 4,3 s</span><span>713 km WLTP</span></div>
       <div class="prix"><small>À partir de</small>785 000 MAD</div>
       <div class="links"><a href="#offres">Découvrir</a><a href="#distributeur">Essayer</a></div></div>
     </article>
     <article class="card rv" data-cat="berline elec">
-      <div class="ph"><img src="assets/eqs-card.jpg" alt="EQS berline électrique blanche"><img class="r1-alt" src="assets/eqs-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.58) contrast(1.08) saturate(.9)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
-      <div class="tx"><div class="cat">Berline · Électrique</div><h3>EQS</h3>
-      <p>La Classe S électrique : silhouette d'une fluidité record, MBUX Hyperscreen et jusqu'à 809 km d'autonomie.</p>
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/eqs-card.jpg" alt="EQS berline électrique blanche"><img class="r1-alt" src="assets/eqs-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.58) contrast(1.08) saturate(.9)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="tx"><div class="cat">Berline · Électrique · Nouveau 2026</div><h3>Nouvel EQS</h3>
+      <p>Nouvel EQS 2026 : 408 ch, jusqu'à 926 km d'autonomie WLTP, architecture 800 V et recharge jusqu'à 350 kW. La Classe S électrique, en silence.</p>
+      <div class="specs"><span>408 ch</span><span>0–100 : 5,9 s</span><span>926 km WLTP</span></div>
       <div class="prix"><small>À partir de</small>1 165 000 MAD</div>
       <div class="links"><a href="#electrique">Découvrir</a><a href="#distributeur">Essayer</a></div></div>
     </article>
     <article class="card rv" data-cat="suv icone">
-      <div class="ph"><img src="assets/g-card.jpg" alt="Classe G noir sur route côtière"><img class="r1-alt" src="assets/g-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.68) contrast(1.14) saturate(1.05)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/g-card.jpg" alt="Classe G noir sur route côtière"><img class="r1-alt" src="assets/g-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.68) contrast(1.14) saturate(1.05)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
       <div class="tx"><div class="cat">SUV · Icône</div><h3>Classe G</h3>
-      <p>Plus forte que le temps. Le G reste le G : silhouette inchangée depuis 1979, capacités tout-terrain légendaires, désormais aussi en électrique.</p>
+      <p>Plus forte que le temps. Le G reste le G : silhouette inchangée depuis 1979, capacités tout-terrain légendaires — et le G 580 électrique, 579 ch et G-Turn.</p>
+      <div class="specs"><span>579 ch</span><span>0–100 : 4,7 s</span><span>G-Turn</span></div>
       <div class="prix"><small>À partir de</small>1 450 000 MAD</div>
       <div class="links"><a href="#classeg">Découvrir</a><a href="#distributeur">Essayer</a></div></div>
     </article>
     <article class="card rv" data-cat="berline">
-      <div class="ph"><img src="assets/hero-card.jpg" alt="Classe C berline" style="filter:hue-rotate(-14deg) saturate(.72) brightness(.92)"><img class="r1-alt" src="assets/hero-card.jpg" alt="" aria-hidden="true" style="filter:hue-rotate(-14deg) saturate(.72) brightness(.92) brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/hero-card.jpg" alt="Classe C berline" style="filter:hue-rotate(-14deg) saturate(.72) brightness(.92)"><img class="r1-alt" src="assets/hero-card.jpg" alt="" aria-hidden="true" style="filter:hue-rotate(-14deg) saturate(.72) brightness(.92) brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
       <div class="tx"><div class="cat">Berline</div><h3>Nouvelle Classe C</h3>
       <p>La berline la plus vendue de la marque se modernise : design athlétique, motorisations électrifiées et MB.OS à bord.</p>
       <div class="prix"><small>À partir de</small>599 000 MAD</div>
       <div class="links"><a href="#offres">Découvrir</a><a href="#distributeur">Essayer</a></div></div>
     </article>
+
+    <article class="card rv" data-cat="berline elec">
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/cla-card.jpg" alt="Nouveau CLA 250+ argent sur la corniche"><img class="r1-alt" src="assets/cla-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="tx"><div class="cat">Berline · Électrique · Nouveau</div><h3>CLA 250+</h3>
+      <p>Le coupé 4 portes 100 % électrique : 272 ch, jusqu'à 792 km d'autonomie WLTP et 325 km récupérés en 10 minutes de recharge.</p>
+      <div class="specs"><span>272 ch</span><span>0–100 : 6,7 s</span><span>792 km WLTP</span></div>
+      <div class="prix"><small>Prix Maroc</small>Prix sur demande</div>
+      <div class="links"><a href="#comparer">Comparer</a><a href="#distributeur">Essayer</a></div></div>
+    </article>
+    <article class="card rv" data-cat="icone amg">
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/amg-gt-card.jpg" alt="Mercedes-AMG GT 63 gris sur circuit au crépuscule"><img class="r1-alt" src="assets/amg-gt-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.68) contrast(1.14) saturate(1.05)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="tx"><div class="cat">Coupé 4 portes · AMG</div><h3>AMG GT 63</h3>
+      <p>Le grand tourisme selon Affalterbach : V8 4.0 biturbo de 585 ch et 800 Nm, dans un coupé 4 portes taillé pour la route.</p>
+      <div class="specs"><span>585 ch</span><span>800 Nm</span><span>V8 biturbo</span></div>
+      <div class="prix"><small>Prix Maroc</small>Prix sur demande</div>
+      <div class="links"><a href="#comparer">Comparer</a><a href="#distributeur">Essayer</a></div></div>
+    </article>
+    <article class="card rv" data-cat="berline amg">
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/cle-card.jpg" alt="Mercedes-AMG CLE 53 rouge sur route de montagne au coucher du soleil"><img class="r1-alt" src="assets/cle-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="tx"><div class="cat">Coupé · AMG</div><h3>CLE 53 AMG</h3>
+      <p>Le coupé AMG au quotidien : 6 cylindres 3.0 biturbo de 449 ch, 600 Nm en overboost, 0–100 km/h en 4,2 s.</p>
+      <div class="specs"><span>449 ch</span><span>0–100 : 4,2 s</span><span>600 Nm</span></div>
+      <div class="prix"><small>Prix Maroc</small>Prix sur demande</div>
+      <div class="links"><a href="#comparer">Comparer</a><a href="#distributeur">Essayer</a></div></div>
+    </article>
+    <article class="card rv" data-cat="suv">
+      <div class="ph"><img loading="lazy" decoding="async" src="assets/hero-card.jpg" alt="Nouveau GLB 200 hybride" style="filter:sepia(.28) saturate(1.15) brightness(.95)"><img class="r1-alt" src="assets/hero-card.jpg" alt="" aria-hidden="true" style="filter:sepia(.28) saturate(1.15) brightness(.95) brightness(.6) contrast(1.1)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="tx"><div class="cat">SUV · Hybride · 7 places</div><h3>Nouveau GLB 200</h3>
+      <p>Le SUV familial passe à l'hybride 48 V : 184 ch, jusqu'à 7 places et un coffre de 540 litres.</p>
+      <div class="specs"><span>184 ch</span><span>0–100 : 8,7 s</span><span>7 places</span></div>
+      <div class="prix"><small>Prix Maroc</small>Prix sur demande</div>
+      <div class="links"><a href="#comparer">Comparer</a><a href="#distributeur">Essayer</a></div></div>
+    </article>
   </div>
 </section>
 
 
+
+<!-- COMPARATEUR -->
+<section class="bloc" id="comparer" style="padding-top:20px">
+  <div class="sec-head rv"><h2 class="titre">Comparez les étoiles.</h2><p>Choisissez jusqu'à 3 modèles : puissance, accélération, autonomie et recharge, côte à côte. Les prix Maroc sont à titre indicatif.</p></div>
+  <div class="cmp-pick rv" id="cmpPick"></div>
+  <div class="cmp-wrap rv"><table class="cmp" id="cmpTable"></table></div>
+  <p class="rv" style="color:var(--gris);font-size:13px;margin-top:14px">* Prix à titre indicatif — tarif Maroc à confirmer auprès d'Auto Nejma. Autonomies WLTP (cycle européen).</p>
+  <div class="ctas rv"><a class="btn solid" href="#configurateur">Configurer le vôtre</a><a class="btn ghost" href="#distributeur">Réserver un essai</a></div>
+</section>
+
 <!-- CONFIGURATEUR -->
 <section class="bloc" id="configurateur" style="padding-top:40px">
-  <div class="sec-head rv"><h2 class="titre">Configurez la vôtre.</h2><p>Modèle, couleur, finition, options : le prix en dirhams se calcule en direct. Sans inscription, sans attente — là où le site officiel vous fait remplir un formulaire, ici tout est instantané.</p></div>
+  <div class="sec-head rv"><h2 class="titre">Configurez la vôtre.</h2><p>6 modèles, les vraies couleurs de chaque modèle, finitions et options : le prix en dirhams se calcule en direct, avec le détail ligne par ligne — puis partagez votre configuration par WhatsApp.</p></div>
   <div class="cfg rv">
     <div class="preview">
       <div class="ph"><img id="cfgImg" src="assets/hero-card.jpg" alt="Aperçu du modèle configuré"></div>
       <div class="total">
         <div style="font-size:12.5px;letter-spacing:.26em;color:var(--gris)">TOTAL · <span id="cfgName">GLC électrique</span> · <span id="cfgColorName">Argent high-tech</span></div>
         <div class="tt" id="cfgTotal">785 000 MAD</div>
-        <div class="tm">ou environ <b id="cfgMonth">12 700 MAD/mois</b> en LLD 37 mois (estimation)</div>
-        <div class="ctas" style="margin-top:18px"><a class="btn solid" href="#essai">Réserver un essai de ce modèle</a></div>
+        <div class="tm" id="cfgMonth">ou environ <b>12 700 MAD/mois</b> en LLD 37 mois (estimation)</div>
+        <div class="cfg-sum" id="cfgSum"></div>
+        <div class="ctas" style="margin-top:18px"><a class="btn solid" href="#essai">Réserver un essai de ce modèle</a><a class="btn ghost" id="cfgWa" href="https://wa.me/212801020020" target="_blank" rel="noopener">WhatsApp</a><button class="btn ghost" id="cfgCopy" type="button">Copier</button></div>
       </div>
     </div>
     <div>
@@ -499,15 +581,19 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 <section class="bloc" id="stock" style="padding-top:30px">
   <div class="sec-head rv"><h2 class="titre">Disponibles au Maroc, tout de suite.</h2><p>Trois étoiles prêtes à partir dans le réseau Auto Nejma. Réservez la vôtre avant qu'elle ne roule sans vous.</p></div>
   <div class="stock">
-    <article class="card rv"><div class="ph"><span class="ville-badge">CASABLANCA · CORNICHE</span><img src="assets/hero-card.jpg" alt="GLC électrique en stock à Casablanca"><img class="r1-alt" src="assets/hero-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+    <article class="card rv"><div class="ph"><span class="ville-badge">CASABLANCA · CORNICHE</span><img loading="lazy" decoding="async" src="assets/hero-card.jpg" alt="GLC électrique en stock à Casablanca"><img class="r1-alt" src="assets/hero-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
       <div class="tx"><div class="cat">Stock · Électrique</div><h3>GLC électrique</h3><p>Argent high-tech, Progressive Line. Au flagship de la Corniche, prêt pour livraison immédiate.</p>
       <div class="prix"><small>Prix Maroc</small>785 000 MAD</div><div class="links"><a href="#essai">Réserver un essai</a></div></div></article>
-    <article class="card rv"><div class="ph"><span class="ville-badge">TANGER</span><img src="assets/g-card.jpg" alt="Classe G en stock à Tanger"><img class="r1-alt" src="assets/g-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.68) contrast(1.14) saturate(1.05)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+    <article class="card rv"><div class="ph"><span class="ville-badge">TANGER</span><img loading="lazy" decoding="async" src="assets/g-card.jpg" alt="Classe G en stock à Tanger"><img class="r1-alt" src="assets/g-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.68) contrast(1.14) saturate(1.05)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
       <div class="tx"><div class="cat">Stock · Icône</div><h3>Classe G</h3><p>Noir obsidienne, intérieur cuir noir. L'icône attend à Tanger — une seule unité.</p>
       <div class="prix"><small>Prix Maroc</small>1 450 000 MAD</div><div class="links"><a href="#essai">Réserver un essai</a></div></div></article>
-    <article class="card rv"><div class="ph"><span class="ville-badge">RABAT</span><img src="assets/eqs-card.jpg" alt="EQS en stock à Rabat"><img class="r1-alt" src="assets/eqs-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.58) contrast(1.08) saturate(.9)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+    <article class="card rv"><div class="ph"><span class="ville-badge">RABAT</span><img loading="lazy" decoding="async" src="assets/eqs-card.jpg" alt="EQS en stock à Rabat"><img class="r1-alt" src="assets/eqs-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.58) contrast(1.08) saturate(.9)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
       <div class="tx"><div class="cat">Stock · Électrique</div><h3>EQS</h3><p>Blanc polaire, MBUX Hyperscreen. La limousine électrique, disponible à Rabat.</p>
       <div class="prix"><small>Prix Maroc</small>1 165 000 MAD</div><div class="links"><a href="#essai">Réserver un essai</a></div></div></article>
+
+    <article class="card rv"><div class="ph"><span class="ville-badge">CASABLANCA · CORNICHE</span><img loading="lazy" decoding="async" src="assets/cla-card.jpg" alt="CLA 250+ en stock à Casablanca"><img class="r1-alt" src="assets/cla-card.jpg" alt="" aria-hidden="true" style="filter:brightness(.6) contrast(1.1) saturate(.88)"><span class="r1-shade"></span><span class="r1-chip"></span></div>
+      <div class="tx"><div class="cat">Stock · Électrique · Nouveau</div><h3>CLA 250+</h3><p>Argent high-tech, Progressive Line. Le nouveau coupé électrique, déjà au flagship de la Corniche.</p>
+      <div class="prix"><small>Prix Maroc</small>Prix sur demande</div><div class="links"><a href="#essai">Réserver un essai</a></div></div></article>
   </div>
 </section>
 
@@ -592,7 +678,7 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 
 <!-- ELECTRIQUE / INTERIEUR -->
 <div class="chap" id="electrique">
-  <video src="assets/interior-film.mp4" autoplay muted loop playsinline></video>
+  <video src="assets/interior-film.mp4" autoplay preload="metadata" muted loop playsinline></video>
   <div class="shade"></div>
   <div class="tx rv">
     <div class="kicker">MBUX Hyperscreen · MB.OS</div>
@@ -602,19 +688,19 @@ footer{background:#000;border-top:1px solid var(--ligne)}
       <div class="stat"><b><span class="cnt" data-n="713">0</span> km</b><span>Autonomie GLC élec.</span></div>
       <div class="stat"><b><span class="cnt" data-n="489">0</span> ch</b><span>GLC 400 4MATIC</span></div>
       <div class="stat"><b><span class="cnt" data-n="800">0</span> V</b><span>Architecture de charge</span></div>
-      <div class="stat"><b><span class="cnt" data-n="29">0</span> min</b><span>Recharge 10–80 %</span></div>
+      <div class="stat"><b><span class="cnt" data-n="22">0</span> min</b><span>Recharge 10–80 %</span></div>
     </div>
   </div>
 </div>
 
 <!-- EQS VIDEO -->
 <div class="chap">
-  <video src="assets/eqs-film.mp4" autoplay muted loop playsinline></video>
+  <video src="assets/eqs-film.mp4" autoplay preload="metadata" muted loop playsinline></video>
   <div class="shade"></div>
   <div class="tx rv">
-    <div class="kicker">EQS · 100 % électrique</div>
+    <div class="kicker">Nouvel EQS 2026 · 100 % électrique</div>
     <h2 class="big">Le luxe, en silence.</h2>
-    <p class="sub" style="margin-top:14px;color:#d9d9d9;max-width:560px;line-height:1.55;font-size:17px">Le coefficient de traînée le plus faible au monde pour une voiture de série. Jusqu'à 809 km sans s'arrêter — ni faire de bruit.</p>
+    <p class="sub" style="margin-top:14px;color:#d9d9d9;max-width:560px;line-height:1.55;font-size:17px">Le coefficient de traînée le plus faible au monde pour une voiture de série. Jusqu'à 926 km sans s'arrêter — ni faire de bruit.</p>
     <div class="ctas"><a class="btn solid" href="#modeles">Découvrir EQS</a><a class="btn ghost" href="#offres">Les offres électriques</a></div>
   </div>
 </div>
@@ -623,10 +709,10 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 <section class="bloc" id="univers">
   <div class="sec-head rv"><h2 class="titre">L'univers Mercedes-Benz.</h2><p>Quatre mondes, une étoile : la performance AMG, le luxe Maybach, l'icône G et 140 ans d'histoire.</p></div>
   <div class="uni">
-    <a href="#classeg" class="rv"><img src="assets/g-card.jpg" alt="Mercedes-AMG"><div class="lb"><h3>Mercedes-AMG</h3><span>La performance →</span></div></a>
-    <a href="#electrique" class="rv"><img src="assets/interior-card.jpg" alt="Mercedes-Maybach intérieur"><div class="lb"><h3>Mercedes-Maybach</h3><span>Le luxe ultime →</span></div></a>
-    <a href="#classeg" class="rv"><img src="assets/g-card.jpg" alt="Classe G" style="filter:brightness(.8) saturate(.8)"><div class="lb"><h3>Classe G</h3><span>L'icône →</span></div></a>
-    <a href="#modeles" class="rv"><img src="assets/eqs-card.jpg" alt="Électrique EQ"><div class="lb"><h3>Électrique</h3><span>L'univers EQ →</span></div></a>
+    <a href="#classeg" class="rv"><img loading="lazy" decoding="async" src="assets/g-card.jpg" alt="Mercedes-AMG"><div class="lb"><h3>Mercedes-AMG</h3><span>La performance →</span></div></a>
+    <a href="#electrique" class="rv"><img loading="lazy" decoding="async" src="assets/interior-card.jpg" alt="Mercedes-Maybach intérieur"><div class="lb"><h3>Mercedes-Maybach</h3><span>Le luxe ultime →</span></div></a>
+    <a href="#classeg" class="rv"><img loading="lazy" decoding="async" src="assets/g-card.jpg" alt="Classe G" style="filter:brightness(.8) saturate(.8)"><div class="lb"><h3>Classe G</h3><span>L'icône →</span></div></a>
+    <a href="#modeles" class="rv"><img loading="lazy" decoding="async" src="assets/eqs-card.jpg" alt="Électrique EQ"><div class="lb"><h3>Électrique</h3><span>L'univers EQ →</span></div></a>
   </div>
 </section>
 
@@ -645,6 +731,7 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 <div class="distri" id="distributeur"><div class="distri-in">
   <div class="rv"><div class="kicker">Essai · Maroc</div><h2 class="titre" style="color:#fff">Réservez votre essai.</h2>
   <p style="color:var(--gris);margin-top:14px;line-height:1.6;max-width:48ch">Choisissez votre ville et votre modèle : un conseiller Auto Nejma vous rappelle pour confirmer le rendez-vous. Réponse le jour même, aux heures d'ouverture.</p>
+  <p style="color:var(--gris);margin-top:14px;line-height:1.6">Numéro unique Mercedes-Benz Maroc : <a href="tel:0801020020" style="color:var(--bleu)">0801 020 020</a> · <a href="https://wa.me/212801020020" target="_blank" rel="noopener" style="color:var(--bleu)">WhatsApp →</a></p>
   <div class="shows" style="grid-template-columns:1fr 1fr;margin-top:30px">
     <div><h3>Casablanca</h3><p>Flagship Corniche — la Maison Mercedes-Benz Maroc</p><a href="https://www.google.com/maps/search/Mercedes-Benz+Auto+Nejma+Casablanca" target="_blank" rel="noopener">Itinéraire →</a></div>
     <div><h3>Rabat</h3><p>Showroom Auto Nejma Rabat</p><a href="https://www.google.com/maps/search/Mercedes-Benz+Auto+Nejma+Rabat" target="_blank" rel="noopener">Itinéraire →</a></div>
@@ -653,7 +740,7 @@ footer{background:#000;border-top:1px solid var(--ligne)}
   </div></div>
   <form class="essai rv" id="essai" onsubmit="return sendEssai(event)">
     <select id="eVille" aria-label="Ville"><option>Casablanca — Corniche (Flagship)</option><option>Rabat</option><option>Tanger</option><option>Marrakech</option><option>Agadir</option><option>Fès</option></select>
-    <select id="eModele" aria-label="Modèle"><option>GLC électrique</option><option>EQS</option><option>Classe G</option><option>Nouvelle Classe C</option><option>Classe A</option><option>GLB</option><option>CLA</option></select>
+    <select id="eModele" aria-label="Modèle"><option>GLC électrique</option><option>EQS</option><option>Classe G</option><option>Nouvelle Classe C</option><option>Classe A</option><option>GLB 200</option><option>CLA 250+</option><option>AMG GT 63</option><option>CLE 53 AMG</option></select>
     <input id="eNom" type="text" placeholder="Votre nom" required aria-label="Votre nom">
     <input id="eTel" type="tel" placeholder="Votre téléphone (06…)" required aria-label="Votre téléphone">
     <button type="submit" style="background:var(--bleu);border:0;color:#000;font-weight:700;padding:16px;font-size:15.5px">Demander mon essai</button>
@@ -664,28 +751,30 @@ footer{background:#000;border-top:1px solid var(--ligne)}
 <!-- FOOTER -->
 <footer>
   <div class="fcols">
-    <div><h4>Acheter</h4><a href="#modeles">Tous les modèles</a><a href="#offres">Offres du moment</a><a href="#offres">Véhicules en stock</a><a href="#modeles">Configurateur</a><a href="#distributeur">Réserver un essai</a></div>
+    <div><h4>Acheter</h4><a href="#modeles">Tous les modèles</a><a href="#offres">Offres du moment</a><a href="#stock">Véhicules en stock</a><a href="#configurateur">Configurateur</a><a href="#comparer">Comparer les modèles</a><a href="#distributeur">Réserver un essai</a></div>
     <div><h4>Services</h4><a href="#services">Mercedes me</a><a href="#services">Entretien</a><a href="#services">Garantie</a><a href="#services">Assurance</a><a href="#services">Accessoires</a></div>
     <div><h4>Découvrir</h4><a href="#electrique">Électrique</a><a href="#univers">Mercedes-AMG</a><a href="#univers">Mercedes-Maybach</a><a href="#classeg">Classe G</a><a href="#univers">Classic</a></div>
-    <div><h4>Entreprise</h4><a href="#">Mercedes-Benz Group</a><a href="#">Carrières</a><a href="#">Presse</a><a href="#">Développement durable</a><a href="#">Contact</a></div>
+    <div><h4>Mercedes-Benz Maroc</h4><a href="#maison">La Maison</a><a href="#comparer">Comparer les modèles</a><a href="#configurateur">Configurateur</a><a href="#distributeur">Showrooms</a><a href="tel:0801020020">0801 020 020</a></div>
   </div>
-  <div class="legal">
+  <div class="legal" id="mentions">
     <b style="color:#8a8a8a">Mercedes-Benz au Maroc — réseau Auto Nejma (distributeur général depuis 1963) : Casablanca Corniche (flagship), Rabat, Tanger, Marrakech, Agadir, Fès. Prix Maroc affichés en dirhams (MAD), convertis à titre indicatif.</b><br><br><b style="color:#8a8a8a">Mentions légales des offres (reprises de la page d'accueil officielle).</b><br>
     Classe A Edition 140 — Location Longue Durée : Classe A 180 Edition 140, 45 000 km, sans apport, 37 loyers mensuels de 350 €. Modèle présenté : Classe A 180 Edition 140 avec jantes AMG 19'', peinture métallisée gris montagne et pack Sport Black, 37 loyers mensuels de 374 €. Offre au prix tarif remisé du 01/09/26, valable dans la limite des stocks disponibles pour toute commande d'un véhicule neuf du 01/10/26 au 31/10/26 et livraison avant le 27/12/26 chez les distributeurs participants, sous réserve d'acceptation du dossier par Mercedes-Benz Financial Services SA, 7 av. Niepce, 78180 Montigny. RCS Versailles 304 974 249, N° ORIAS 07009177.<br>
     Nouveau GLB Hybride — LLD 45 000 km : GLB 200 hybride Progressive Line, 37 loyers linéaires mensuels de 615 €. Modèle présenté : GLB 200 hybride AMG Line avec pack Sport Black, 37 loyers mensuels de 730 €. GLB électrique — LLD : 1er loyer de 545 € après déduction de la prime Coup de pouce Véhicules Particuliers Électriques de 3 590 €, puis 36 loyers mensuels de 545 €. CLA Shooting Brake Hybride — LLD : 37 loyers linéaires mensuels de 530 €. CLA Berline électrique — LLD : 1er loyer de 545 € après prime, puis 36 loyers de 545 €. Marco Polo : avantage client de 12 000 € TTC sous forme de remise immédiate, commandes du 28/09/2026 au 18/10/2026. Autonomies et consommations selon le cycle WLTP. Les visuels de cette démo sont générés par IA et peuvent différer des modèles réels.
   </div>
   <div class="fbot">
-    <span>© 2026 Mercedes-Benz Maroc — copie d'étude</span><a href="#">Mentions légales</a><a href="#">Confidentialité</a><a href="#">Cookies</a>
-    <span class="demo">Démo réalisée par VERTEX WEB avec le modèle « Websites in 2026 » — site non affilié à Mercedes-Benz Group AG.</span>
+    <span>© 2026 Mercedes-Benz Maroc — copie d'étude</span><a href="#mentions">Mentions légales</a><a href="#mentions">Confidentialité</a><a href="#mentions">Cookies</a>
+    <span class="demo">Démo v4 réalisée par VERTEX WEB — site non affilié à Mercedes-Benz Group AG.</span>
   </div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/212801020020?text=Bonjour%20Mercedes-Benz%20Maroc%2C%20je%20souhaite%20un%20renseignement." target="_blank" rel="noopener" aria-label="WhatsApp Mercedes-Benz Maroc"><svg viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></a>
 
 <!-- BARRE MOBILE -->
 <div class="mbar"><a href="#configurateur">Configurer</a><a href="#essai">Réserver un essai</a><a href="#distributeur">Showrooms</a></div>
 
 <script>
 /* ============ MARQUEE ============ */
-(()=>{const t=document.getElementById('mq');const s=' GLC ÉLECTRIQUE <b>✦</b> CLASSE G <b>✦</b> EQS <b>✦</b> MERCEDES-AMG <b>✦</b> MAYBACH <b>✦</b> MBUX <b>✦</b>';t.innerHTML=s.repeat(6);})();
+(()=>{const t=document.getElementById('mq');const s=' GLC ÉLECTRIQUE <b>✦</b> NOUVEAU CLA 250+ <b>✦</b> EQS · 926 KM <b>✦</b> CLASSE G <b>✦</b> MERCEDES-AMG <b>✦</b> MAYBACH <b>✦</b> MBUX <b>✦</b>';t.innerHTML=s.repeat(6);})();
 
 /* ============ CURSEUR + PROGRESS ============ */
 (()=>{const d=document.getElementById('cdot'),r=document.getElementById('cring');let x=0,y=0,rx=0,ry=0;
@@ -730,44 +819,98 @@ const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const
 document.querySelectorAll('.cnt').forEach(el=>io2.observe(el));
 document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
-const f=b.dataset.f;document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&!c.dataset.cat.includes(f)));});
+const f=b.dataset.f;document.querySelectorAll('#modeles .card').forEach(c=>c.classList.toggle('hide',f!=='all'&&!(c.dataset.cat||'').includes(f)));});
 
 /* ============ CONFIGURATEUR ============ */
+const PAINT={
+ argent:{n:'Argent high-tech métallisé',c:'#c0c4c9',f:''},
+ noir:{n:'Noir obsidienne métallisé',c:'#0b0b0d',f:'brightness(.5) saturate(.75)'},
+ blanc:{n:'Blanc polaire',c:'#f2f2f0',f:'brightness(1.3) saturate(.35)'},
+ rouge:{n:'Rouge Patagonie MANUFAKTUR',c:'#8f1220',f:'sepia(.85) hue-rotate(-50deg) saturate(3.2) brightness(.95) contrast(1.05)'},
+ bleu:{n:'Bleu limpide métallisé',c:'#274b73',f:'sepia(.4) hue-rotate(168deg) saturate(1.9) brightness(.85)'},
+ graphite:{n:'Gris graphite',c:'#6a6f75',f:'brightness(.75) saturate(.6)'},
+ nautique:{n:'Bleu nautique métallisé',c:'#1d2f45',f:'sepia(.4) hue-rotate(175deg) saturate(1.6) brightness(.8)'},
+ grisg:{n:'Gris G manufaktur',c:'#55585c',f:'brightness(.7) saturate(.5)'},
+ spectral:{n:'Bleu spectral métallisé',c:'#2b4a6f',f:'sepia(.4) hue-rotate(170deg) saturate(1.8) brightness(.85)'},
+ selenite:{n:'Gris sélénite magno',c:'#6f7276',f:'brightness(.7) saturate(.5)'}
+};
 const CFG={
- models:[{n:'GLC électrique',p:785000,img:'assets/hero-card.jpg'},{n:'EQS',p:1165000,img:'assets/eqs-card.jpg'},{n:'Classe G',p:1450000,img:'assets/g-card.jpg'},{n:'Nouvelle Classe C',p:599000,img:'assets/hero-card.jpg',f:'hue-rotate(-14deg) saturate(.72) brightness(.92)'}],
- colors:[{n:'Argent high-tech métallisé',c:'#c0c4c9',f:''},{n:'Noir obsidienne métallisé',c:'#0b0b0d',f:'brightness(.5) saturate(.75)'},{n:'Blanc polaire',c:'#f2f2f0',f:'brightness(1.3) saturate(.35)'},{n:'Rouge Patagonie MANUFAKTUR',c:'#8f1220',f:'sepia(.85) hue-rotate(-50deg) saturate(3.2) brightness(.95) contrast(1.05)'},{n:'Bleu limpide métallisé',c:'#274b73',f:'sepia(.4) hue-rotate(168deg) saturate(1.9) brightness(.85)'}],
+ models:[
+  {n:'GLC électrique',p:785000,img:'assets/hero-card.jpg',colors:[PAINT.argent,PAINT.noir,PAINT.blanc,PAINT.rouge,PAINT.bleu]},
+  {n:'Nouvel EQS',p:1165000,img:'assets/eqs-card.jpg',colors:[PAINT.blanc,PAINT.noir,PAINT.argent,PAINT.graphite,PAINT.nautique]},
+  {n:'Classe G',p:1450000,img:'assets/g-card.jpg',colors:[PAINT.noir,PAINT.grisg,PAINT.argent,PAINT.rouge]},
+  {n:'Nouvelle Classe C',p:599000,img:'assets/hero-card.jpg',f:'hue-rotate(-14deg) saturate(.72) brightness(.92)',colors:[PAINT.argent,PAINT.noir,PAINT.blanc,PAINT.bleu]},
+  {n:'CLA 250+',p:null,img:'assets/cla-card.jpg',colors:[PAINT.argent,PAINT.noir,PAINT.blanc,PAINT.spectral]},
+  {n:'AMG GT 63',p:null,img:'assets/amg-gt-card.jpg',colors:[PAINT.selenite,PAINT.noir,PAINT.rouge,PAINT.blanc]}
+ ],
  trims:[{n:'Progressive Line',p:0},{n:'AMG Line',p:45000},{n:'MANUFAKTUR',p:90000}],
  opts:[{n:'Toit panoramique SKY CONTROL',p:18000},{n:'Pack Premium (Burmester 3D, sièges climatisés)',p:32000},{n:'DIGITAL LIGHT',p:12500},{n:'Pack Hiver (volant + sièges chauffants)',p:6500}]
 };
 let cfg={m:0,c:0,t:0,o:new Set()};
 const fmt=n=>n.toLocaleString('fr-FR')+' MAD';
-function cfgRender(sel,items,cb){const el=document.getElementById(sel);el.innerHTML='';items.forEach((it,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML=it.n+(it.p?` <small>+ ${fmt(it.p)}</small>`:'');b.onclick=()=>cb(i);el.appendChild(b);});}
+function cfgRender(sel,items,cb){const el=document.getElementById(sel);el.innerHTML='';items.forEach((it,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML=it.n+(it.p?` <small>+ ${fmt(it.p)}</small>`:(it.p===null?' <small>Sur demande</small>':''));b.onclick=()=>cb(i);el.appendChild(b);});}
+function cfgColors(){const el=document.getElementById('cfgColors');el.innerHTML='';CFG.models[cfg.m].colors.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.style.background=c.c;b.title=c.n;b.setAttribute('aria-label',c.n);b.onclick=()=>{cfg.c=i;cfgPaint();};el.appendChild(b);});}
+function cfgSummary(M){
+ const el=document.getElementById('cfgSum');
+ if(M.p==null){el.innerHTML='<div><span>Modèle</span><b>'+M.n+'</b></div><div><span>Tarif</span><b>Prix sur demande</b></div>';return;}
+ let h='<div><span>Base · '+M.n+'</span><b>'+fmt(M.p)+'</b></div>';
+ h+='<div><span>Finition · '+CFG.trims[cfg.t].n+'</span><b>'+(CFG.trims[cfg.t].p?'+ '+fmt(CFG.trims[cfg.t].p):'incluse')+'</b></div>';
+ let os=0;cfg.o.forEach(i=>os+=CFG.opts[i].p);
+ h+='<div><span>Options ('+cfg.o.size+')</span><b>'+(os?'+ '+fmt(os):'—')+'</b></div>';
+ el.innerHTML=h;}
 function cfgPaint(){
- const M=CFG.models[cfg.m];
- const im=document.getElementById('cfgImg');im.src=M.img;im.style.filter=((M.f||'')+' '+(CFG.colors[cfg.c].f||'')).trim();
+ const M=CFG.models[cfg.m],C=M.colors[cfg.c];
+ const im=document.getElementById('cfgImg');im.src=M.img;im.style.filter=((M.f||'')+' '+(C.f||'')).trim();
  document.getElementById('cfgName').textContent=M.n;
- document.getElementById('cfgColorName').textContent=CFG.colors[cfg.c].n.split(' métallisé')[0];
- document.getElementById('cfgColorLabel').textContent=CFG.colors[cfg.c].n;
- let tot=M.p+CFG.trims[cfg.t].p;cfg.o.forEach(i=>tot+=CFG.opts[i].p);
- document.getElementById('cfgTotal').textContent=fmt(tot);
- document.getElementById('cfgMonth').textContent=(Math.round(tot*0.0162/100)*100).toLocaleString('fr-FR')+' MAD/mois';
+ document.getElementById('cfgColorName').textContent=C.n;
+ document.getElementById('cfgColorLabel').textContent=C.n+' — '+M.n;
+ const totEl=document.getElementById('cfgTotal'),moEl=document.getElementById('cfgMonth');
+ if(M.p==null){totEl.textContent='Prix sur demande';moEl.innerHTML='Tarif Maroc à confirmer — appelez le <b>0801 020 020</b>';}
+ else{let tot=M.p+CFG.trims[cfg.t].p;cfg.o.forEach(i=>tot+=CFG.opts[i].p);
+ totEl.textContent=fmt(tot);
+ moEl.innerHTML='ou environ <b>'+(Math.round(tot*0.0162/100)*100).toLocaleString('fr-FR')+' MAD/mois</b> en LLD 37 mois (estimation)';}
+ cfgSummary(M);
+ const txt='Bonjour Mercedes-Benz Maroc, voici ma configuration : '+M.n+' — '+C.n+' — '+CFG.trims[cfg.t].n+(M.p==null?' (prix sur demande)':' — total '+totEl.textContent)+'.';
+ document.getElementById('cfgWa').href='https://wa.me/212801020020?text='+encodeURIComponent(txt);
  document.querySelectorAll('#cfgModels button').forEach((b,i)=>b.classList.toggle('on',i===cfg.m));
  document.querySelectorAll('#cfgTrims button').forEach((b,i)=>b.classList.toggle('on',i===cfg.t));
  document.querySelectorAll('#cfgColors button').forEach((b,i)=>b.classList.toggle('on',i===cfg.c));
 }
-cfgRender('cfgModels',CFG.models,i=>{cfg.m=i;cfgPaint();});
+cfgRender('cfgModels',CFG.models,i=>{cfg.m=i;cfg.c=0;cfgColors();cfgPaint();});
 cfgRender('cfgTrims',CFG.trims,i=>{cfg.t=i;cfgPaint();});
-(()=>{const el=document.getElementById('cfgColors');CFG.colors.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.style.background=c.c;b.title=c.n;b.onclick=()=>{cfg.c=i;cfgPaint();};el.appendChild(b);});
-const oe=document.getElementById('cfgOpts');CFG.opts.forEach((o,i)=>{const l=document.createElement('label');l.innerHTML=`<span><input type="checkbox"> ${o.n}</span><b>+ ${fmt(o.p)}</b>`;l.querySelector('input').onchange=e=>{if(e.target.checked)cfg.o.add(i);else cfg.o.delete(i);cfgPaint();};oe.appendChild(l);});})();
+cfgColors();
+(()=>{const oe=document.getElementById('cfgOpts');CFG.opts.forEach((o,i)=>{const l=document.createElement('label');l.innerHTML=`<span><input type="checkbox"> ${o.n}</span><b>+ ${fmt(o.p)}</b>`;l.querySelector('input').onchange=e=>{if(e.target.checked)cfg.o.add(i);else cfg.o.delete(i);cfgPaint();};oe.appendChild(l);});})();
+document.getElementById('cfgCopy').onclick=()=>{const M=CFG.models[cfg.m];const t='Mercedes-Benz Maroc — '+M.n+' — '+M.colors[cfg.c].n+' — '+CFG.trims[cfg.t].n+' — '+document.getElementById('cfgTotal').textContent;if(navigator.clipboard)navigator.clipboard.writeText(t);const b=document.getElementById('cfgCopy');b.textContent='Copié !';setTimeout(()=>b.textContent='Copier',1600);};
 cfgPaint();
 
 /* ============ ESSAI ============ */
 function sendEssai(e){e.preventDefault();
  const v=document.getElementById('eVille').value,m=document.getElementById('eModele').value,n=document.getElementById('eNom').value.trim(),t=document.getElementById('eTel').value.trim();
  if(!n||!t)return false;
+ const ref='MB-MA-'+Math.floor(1000+Math.random()*9000);
  const ok=document.getElementById('eOk');ok.style.display='block';
- ok.innerHTML=`<b>Demande reçue, ${n}.</b><br>Essai d'une <b>${m}</b> à <b>${v}</b> — un conseiller Auto Nejma vous rappelle au <b>${t}</b> pour confirmer. Référence : <b>MB-MA-${Math.floor(1000+Math.random()*9000)}</b> (démo — aucun envoi réel).`;
+ ok.innerHTML=`<b>Demande reçue, ${n}.</b><br>Essai d'une <b>${m}</b> à <b>${v}</b> — un conseiller Auto Nejma vous rappelle au <b>${t}</b> pour confirmer. Référence : <b>${ref}</b> (démo — aucun envoi réel).<br><br><a href="https://wa.me/212801020020?text=${encodeURIComponent('Bonjour Mercedes-Benz Maroc, je confirme ma demande d essai : '+m+' a '+v+' — ref '+ref+', '+n+' ('+t+')')}" target="_blank" rel="noopener" style="color:var(--bleu)">Confirmer par WhatsApp →</a>`;
  ok.scrollIntoView({behavior:'smooth',block:'center'});return false;}
+
+/* ============ COMPARATEUR ============ */
+const CMP={
+ glc:{n:'GLC 400 4MATIC',rows:['489 ch','4,3 s','713 km','94 kWh','330 kW · 22 min','785 000 MAD *']},
+ cla:{n:'CLA 250+',rows:['272 ch','6,7 s','792 km','85 kWh','320 kW · 22 min','Sur demande']},
+ eqs:{n:'EQS 450+',rows:['408 ch','5,9 s','926 km','122 kWh','350 kW','1 165 000 MAD *']},
+ g:{n:'G 580',rows:['579 ch','4,7 s','473 km','116 kWh','200 kW · 32 min','1 450 000 MAD *']},
+ gt:{n:'AMG GT 63 Coupé',rows:['585 ch','3,2 s','Essence','—','—','Sur demande']}
+};
+const CMP_LABELS=['Puissance','0–100 km/h','Autonomie WLTP','Batterie','Recharge DC','Prix Maroc'];
+let cmpSel=['glc','cla','eqs'];
+function cmpRender(){
+ const pk=document.getElementById('cmpPick');pk.innerHTML='';
+ Object.keys(CMP).forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=CMP[k].n;b.classList.toggle('on',cmpSel.includes(k));
+ b.onclick=()=>{if(cmpSel.includes(k)){if(cmpSel.length>1)cmpSel=cmpSel.filter(x=>x!==k);}else{if(cmpSel.length>=3)cmpSel.shift();cmpSel.push(k);}cmpRender();};pk.appendChild(b);});
+ const t=document.getElementById('cmpTable');
+ let h='<tr><th></th>'+cmpSel.map(k=>'<th>'+CMP[k].n+'</th>').join('')+'</tr>';
+ CMP_LABELS.forEach((lb,i)=>{h+='<tr><td>'+lb+'</td>'+cmpSel.map(k=>'<td>'+CMP[k].rows[i]+'</td>').join('')+'</tr>';});
+ t.innerHTML=h;}
+cmpRender();
 
 /* lecture à l'écran (comme au téléphone) + tap-to-play secours */
 const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{});}else{v.pause();}}),{threshold:.25});
@@ -781,15 +924,15 @@ document.querySelectorAll('.chap video').forEach(v=>{vio.observe(v);v.addEventLi
 "use strict";
 const $=(s,c)=>(c||document).querySelector(s), $$=(s,c)=>Array.from((c||document).querySelectorAll(s));
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), vh=()=>window.innerHeight;
-const IMG={glc:'assets/hero-card.jpg',g:'assets/g-card.jpg',eqs:'assets/eqs-card.jpg',int:'assets/interior-card.jpg'};
+const IMG={glc:'assets/hero-card.jpg',g:'assets/g-card.jpg',eqs:'assets/eqs-card.jpg',int:'assets/interior-card.jpg',cla:'assets/cla-card.jpg',gt:'assets/amg-gt-card.jpg',cle:'assets/cle-card.jpg'};
 function tile(parent,img,big,sm){const d=document.createElement("div");d.className="mp-tile";d.style.backgroundImage=`url(${img})`;d.innerHTML=(big?`<div class="big">${big}</div>`:"")+(sm?`<div class="sm">${sm}</div>`:"");parent.appendChild(d);return d;}
 /* TUNNEL */
 const tStage=$("#mpTunnel .mp-stage"), tTiles=[];
-[IMG.glc,IMG.int,IMG.g,IMG.eqs,IMG.glc,IMG.g].forEach((im,i)=>tTiles.push({el:tile(tStage,im,"",["GLC","MBUX","CLASSE G","EQS","AMG","MAROC"][i]+" · 0"+(i+1)),side:-1,i}));
-[IMG.eqs,IMG.g,IMG.int,IMG.glc,IMG.eqs,IMG.int].forEach((im,i)=>tTiles.push({el:tile(tStage,im,"",["EQS","G 580","HYPERSCREEN","GLC","EQ","MB.OS"][i]+" · 0"+(i+1)),side:1,i}));
+[IMG.glc,IMG.int,IMG.g,IMG.eqs,IMG.cla,IMG.gt].forEach((im,i)=>tTiles.push({el:tile(tStage,im,"",["GLC","MBUX","CLASSE G","EQS","CLA 250+","AMG GT"][i]+" · 0"+(i+1)),side:-1,i}));
+[IMG.eqs,IMG.g,IMG.int,IMG.cla,IMG.cle,IMG.int].forEach((im,i)=>tTiles.push({el:tile(tStage,im,"",["EQS","G 580","HYPERSCREEN","CLA","CLE 53","MB.OS"][i]+" · 0"+(i+1)),side:1,i}));
 /* ORBIT */
 const oStage=$("#mpOrbit .mp-stage"), oTiles=[];
-[[IMG.glc,"GLC"],[IMG.g,"CLASSE G"],[IMG.eqs,"EQS"],[IMG.int,"MBUX"],[IMG.g,"AMG"],[IMG.glc,"EQ"],[IMG.eqs,"MAYBACH"],[IMG.int,"MB.OS"],[IMG.g,"G-TURN"],[IMG.glc,"4MATIC"],[IMG.eqs,"800 V"],[IMG.int,"HEY MERCEDES"]].forEach(([im,t],i)=>oTiles.push(tile(oStage,im,"",t)));
+[[IMG.glc,"GLC"],[IMG.g,"CLASSE G"],[IMG.eqs,"EQS"],[IMG.int,"MBUX"],[IMG.gt,"AMG GT"],[IMG.cla,"CLA 250+"],[IMG.eqs,"MAYBACH"],[IMG.int,"MB.OS"],[IMG.g,"G-TURN"],[IMG.cle,"CLE 53"],[IMG.eqs,"800 V"],[IMG.int,"HEY MERCEDES"]].forEach(([im,t],i)=>oTiles.push(tile(oStage,im,"",t)));
 /* SCATTER */
 const sStage=$("#mpScatter .mp-stage");
 const sDefs=[
@@ -808,12 +951,12 @@ const sBlks=sDefs.map(d=>{const el=document.createElement("div");el.className="b
  sStage.appendChild(el);return{el,d};});
 /* FLUX */
 const track=$("#mpFluxTrack"), fPanels=[];
-[["GLC électrique",IMG.glc],["EQS",IMG.eqs],["Classe G",IMG.g],["MBUX",IMG.int],["Classe C",IMG.glc],["AMG",IMG.g],["Maybach",IMG.int]].forEach(([t,im],i)=>{
+[["GLC électrique",IMG.glc],["CLA 250+",IMG.cla],["EQS",IMG.eqs],["Classe G",IMG.g],["MBUX",IMG.int],["Classe C",IMG.glc],["AMG GT 63",IMG.gt],["CLE 53",IMG.cle],["Maybach",IMG.int]].forEach(([t,im],i)=>{
  const d=document.createElement("div");d.className="panel";d.style.backgroundImage=`url(${im})`;
  d.innerHTML=`<div class="big">${t}</div><div class="sm">PANEL 0${i+1}</div>`;track.appendChild(d);fPanels.push(d);});
 /* CASCADE */
 const cStage=$("#mpCascade .mp-stage"), cCards=[];
-[["GLC",IMG.glc],["EQS",IMG.eqs],["CLASSE G",IMG.g],["MBUX",IMG.int],["CLASSE C",IMG.glc],["AMG GT",IMG.g],["EQ",IMG.eqs],["MAROC",IMG.int]].forEach(([t,im],i)=>{
+[["GLC",IMG.glc],["EQS",IMG.eqs],["CLASSE G",IMG.g],["MBUX",IMG.int],["CLA 250+",IMG.cla],["AMG GT",IMG.gt],["CLE 53",IMG.cle],["MAROC",IMG.int]].forEach(([t,im],i)=>{
  const d=document.createElement("div");d.className="card";d.style.backgroundImage=`url(${im})`;
  d.style.left=(5+i*11.5)+"%";d.style.top=(7+i*10.5)+"%";d.style.zIndex=10+i;
  d.innerHTML=`<div class="big">${t}</div><div class="sm">GAMME 0${i+1}</div>`;cStage.appendChild(d);cCards.push(d);});
@@ -866,6 +1009,33 @@ if(matchMedia("(pointer:fine)").matches){document.querySelectorAll("#modeles .ca
  c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
   c.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`;});
  c.addEventListener("pointerleave",()=>{c.style.transform="";});});}
+</script>
+
+<script>
+/* ============ MENU MOBILE ============ */
+document.getElementById('burger').addEventListener('click',()=>{const h=document.querySelector('header');h.classList.toggle('open');document.getElementById('burger').setAttribute('aria-expanded',h.classList.contains('open'));});
+document.querySelectorAll('nav.main a').forEach(a=>a.addEventListener('click',()=>document.querySelector('header').classList.remove('open')));
+
+/* ============ CHAMP D'ÉTOILES — Three.js, repli 2D si CDN indisponible ============ */
+(function(){
+ const cv=document.getElementById('starfield');if(!cv)return;
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function init2D(){const ctx=cv.getContext('2d');const stars=[];for(let i=0;i<160;i++)stars.push({x:Math.random(),y:Math.random(),r:.6+Math.random()*1.6,a:.25+Math.random()*.6});
+  function draw(){cv.width=cv.clientWidth*(devicePixelRatio||1);cv.height=cv.clientHeight*(devicePixelRatio||1);const w=cv.width,h=cv.height;ctx.clearRect(0,0,w,h);stars.forEach(s=>{ctx.globalAlpha=s.a;ctx.fillStyle='#cfe8ff';ctx.beginPath();ctx.arc(s.x*w,s.y*h,s.r,0,7);ctx.fill();});ctx.globalAlpha=1;}
+  draw();if(!reduce){let t=0;setInterval(()=>{t+=.05;stars.forEach((s,i)=>s.a=.3+.5*Math.abs(Math.sin(t+i)));draw();},120);}}
+ function init3D(){const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(55,1,.1,1000);cam.position.z=260;
+  const ren=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+  const N=1100,pos=new Float32Array(N*3);for(let i=0;i<N;i++){const r=120+Math.random()*180,th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1);pos[i*3]=r*Math.sin(ph)*Math.cos(th);pos[i*3+1]=r*Math.sin(ph)*Math.sin(th)*.7;pos[i*3+2]=r*Math.cos(ph);}
+  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  const pts=new THREE.Points(geo,new THREE.PointsMaterial({color:0x9fd8ff,size:1.8,transparent:true,opacity:.85}));
+  const ico=new THREE.Mesh(new THREE.IcosahedronGeometry(74,1),new THREE.MeshBasicMaterial({color:0x00adef,wireframe:true,transparent:true,opacity:.22}));
+  scene.add(pts);scene.add(ico);
+  function size(){const w=cv.clientWidth,h=cv.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+  size();addEventListener('resize',size);
+  let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
+  (function loop(){pts.rotation.y+=.0007;ico.rotation.y+=.0012;ico.rotation.x+=.0006;pts.rotation.x+=my*.0004;pts.rotation.y+=mx*.0006;ren.render(scene,cam);if(!reduce)requestAnimationFrame(loop);})();}
+ const sc=document.createElement('script');sc.src='https://unpkg.com/three@0.152.2/build/three.min.js';sc.onload=()=>{try{init3D();}catch(e){init2D();}};sc.onerror=init2D;document.head.appendChild(sc);
+})();
 </script>
 
 <script id="r1-js">
